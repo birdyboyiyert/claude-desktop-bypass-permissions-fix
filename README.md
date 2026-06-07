@@ -9,6 +9,10 @@ enabled** from the in-app toggle on Linux.
 > **master switch** `bypassPermissionsModeEnabled` never gets set, so every
 > session is downgraded to Accept Edits at launch.
 
+> 🤖 **Want Claude to just fix it for you?** Paste the prompt in
+> [`fix-with-claude.md`](./fix-with-claude.md) into Claude Code — it verifies
+> your build is safe first, then applies the fix.
+
 ---
 
 ## Symptom
